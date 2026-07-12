@@ -13,6 +13,11 @@ const noteSchema = new mongoose.Schema(
       default: '',
       trim: true,
     },
+    userId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'User',
+      required: true,
+    },
     tag: {
       type: String,
       enum: TAGS,
